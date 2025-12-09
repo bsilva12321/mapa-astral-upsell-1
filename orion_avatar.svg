@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="grad1" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" style="stop-color:rgb(100, 100, 255);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgb(20, 0, 60);stop-opacity:1" />
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Aura/Background -->
+  <circle cx="100" cy="100" r="90" fill="url(#grad1)" opacity="0.8" />
+  
+  <!-- Head/Hood Silhouette -->
+  <path d="M60 180 Q60 100 100 50 Q140 100 140 180" fill="#0f0f20" />
+  
+  <!-- Glowing Eyes -->
+  <circle cx="85" cy="110" r="4" fill="#00ffff" filter="url(#glow)" />
+  <circle cx="115" cy="110" r="4" fill="#00ffff" filter="url(#glow)" />
+  
+  <!-- Turban/Gem (Akinator vibe) -->
+  <circle cx="100" cy="70" r="6" fill="#d4af37" filter="url(#glow)" border="1px solid white"/>
+  
+  <!-- Constellation lines on face -->
+  <path d="M85 110 L100 130 L115 110" stroke="#4a4ae0" stroke-width="1" fill="none" opacity="0.7"/>
+  <circle cx="100" cy="130" r="1.5" fill="white" />
+  
+  <!-- Beard/Chin subtle shape -->
+  <path d="M90 150 Q100 160 110 150" stroke="#4a4ae0" stroke-width="1" fill="none" />
+</svg>

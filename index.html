@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Desvende os mistérios do seu mapa astral com seu astrólogo pessoal virtual.">
+    <title>Astrólogo Virtual - Sua Jornada Astrológica</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons (Phosphor or FontAwesome) - using SVG embedded or CDN if permissible. Will use simple SVGs or CSS shapes to avoid external deps if possible, but FontAwesome is standard. Using CDN for FontAwesome free. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="stars-bg" id="starsBg"></div>
+    <div class="overlay-gradient"></div>
+
+    <main class="container">
+        <div id="original-offer">
+            <!-- Hero Section -->
+            <header class="hero">
+                <div class="hero-content">
+                    <div class="astrology-symbol-decoration"><i class="fa-solid fa-star-of-david"></i></div>
+                    <h1 class="main-title">Desvende os Mistérios do Seu <span>Mapa Astral</span> com Seu Astrólogo
+                        Pessoal!
+                    </h1>
+
+                    <!-- 1) Orion Preview Section -->
+                    <div class="orion-preview-container fade-in-up">
+                        <div class="orion-avatar-wrapper">
+                            <img src="orion_avatar.svg" alt="Orion Astrólogo IA" class="orion-img glow-pulse">
+                        </div>
+                        <div class="orion-label">
+                            <span class="label-star">✦</span> Seu Astrólogo Pessoal: <strong>Orion IA</strong> <span
+                                class="label-star">✦</span>
+                        </div>
+                    </div>
+
+                    <p class="subtitle">Adicione um toque especial à sua jornada astrológica! Tenha acesso a um
+                        astrólogo
+                        virtual 24 horas por dia, 7 dias por semana.</p>
+
+                    <div class="intro-card fade-in-up">
+                        <p>
+                            "Parabéns por adquirir seu Mapa Astral para 2026! Você está prestes a embarcar em uma
+                            jornada
+                            incrível de autoconhecimento e descoberta. Para tornar essa experiência ainda mais
+                            enriquecedora, apresentamos a você a oportunidade de ter um astrólogo virtual sempre à sua
+                            disposição. <strong>Por apenas R$29,90</strong>, você pode esclarecer todas as suas dúvidas
+                            sobre seu mapa astral e receber orientações personalizadas com facilidade."
+                        </p>
+                    </div>
+                </div>
+            </header>
+
+            <!-- 2) How Orion Was Created Section -->
+            <section class="section orion-creation">
+                <div class="content-wrapper fade-in-on-scroll">
+                    <h2>Como o <span class="gold-text">Orion</span> Foi Criado</h2>
+                    <div class="creation-content glass-panel">
+                        <div class="creation-text">
+                            <p>
+                                "Orion nasceu a partir da união entre programadores especialistas em IA e astrólogos
+                                profissionais com mais de 20 anos de experiência.
+                            </p>
+                            <p>
+                                Ele é atualizado mensalmente com novos dados astrológicos, padrões celestes e
+                                interpretações
+                                modernas.
+                            </p>
+                            <p>
+                                Seu sistema aprende continuamente e adapta as respostas ao seu mapa astral, tornando-se
+                                cada
+                                vez mais preciso e pessoal."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3) Chat Demo Section (Simulated GIF) -->
+            <section class="section chat-demo-section">
+                <div class="chat-wrapper fade-in-on-scroll">
+                    <h3>Veja o Orion em Ação</h3>
+
+                    <div class="phone-mockup">
+                        <div class="chat-header">
+                            <div class="chat-avatar-small">
+                                <img src="orion_avatar.svg" alt="Orion">
+                            </div>
+                            <div class="chat-info">
+                                <span class="chat-name">Orion IA 🔮</span>
+                                <span class="chat-status">Online agora</span>
+                            </div>
+                        </div>
+
+                        <div class="chat-body" id="chatDemoBody">
+                            <!-- Messages will be injected via JS for animation effect -->
+                        </div>
+
+                        <div class="chat-input-area">
+                            <div class="fake-input">Digite sua pergunta...</div>
+                            <div class="send-btn"><i class="fa-solid fa-paper-plane"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 1: What is it -->
+            <section class="section what-is">
+                <div class="content-wrapper fade-in-on-scroll">
+                    <h2>O que é o <span class="gold-text">Astrólogo Virtual</span>?</h2>
+                    <div class="text-block glass-panel">
+                        <p>Nosso astrólogo IA é um assistente inteligente, treinado para fornecer respostas precisas e
+                            insights valiosos sobre sua vida astrológica. Desde questões sobre relacionamentos e
+                            carreira
+                            até desenvolvimento pessoal, você terá um guia confiável sempre ao seu alcance.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Benefits -->
+            <section class="section benefits">
+                <h2 class="fade-in-on-scroll">Benefícios Exclusivos</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card fade-in-on-scroll">
+                        <div class="icon-glow"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Respostas Instantâneas</h3>
+                        <p>Respostas precisas e imediatas para todas as suas perguntas astrológicas.</p>
+                    </div>
+                    <div class="benefit-card fade-in-on-scroll">
+                        <div class="icon-glow"><i class="fa-solid fa-clock"></i></div>
+                        <h3>Acesso 24/7</h3>
+                        <p>Disponível a qualquer momento, sem filas, espera ou agendamentos.</p>
+                    </div>
+                    <div class="benefit-card fade-in-on-scroll">
+                        <div class="icon-glow"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <h3>Interações Personalizadas</h3>
+                        <p>Respostas que se adaptam perfeitamente às nuances do seu mapa astral.</p>
+                    </div>
+                    <div class="benefit-card fade-in-on-scroll">
+                        <div class="icon-glow"><i class="fa-solid fa-book-open"></i></div>
+                        <h3>Aprendizado Contínuo</h3>
+                        <p>Entenda profundamente como a astrologia influencia cada aspecto da sua vida.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: How it Works -->
+            <section class="section how-it-works">
+                <div class="content-wrapper fade-in-on-scroll">
+                    <h2>Como Funciona?</h2>
+                    <div class="steps-container glass-panel">
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <p>Após adquirir o acesso, você terá um painel exclusivo onde poderá interagir com o seu
+                                astrólogo virtual.</p>
+                        </div>
+                        <div class="step-connector"></div>
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <p>Faça suas perguntas e receba respostas detalhadas e esclarecedoras a qualquer momento.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Testimonials -->
+            <section class="section testimonials">
+                <h2 class="fade-in-on-scroll">O que dizem nossos clientes</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card fade-in-on-scroll">
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"Eu sempre tive dúvidas sobre meu ascendente, e o Astrólogo Virtual explicou
+                            tudo
+                            com uma clareza impressionante. Valeu cada centavo!"</p>
+                        <p class="author">- Mariana S.</p>
+                    </div>
+                    <div class="testimonial-card fade-in-on-scroll">
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"Incrível ter alguém para perguntar sobre trânsitos astrológicos às 2 da manhã.
+                            As
+                            respostas são muito profundas."</p>
+                        <p class="author">- Roberto Alves</p>
+                    </div>
+                    <div class="testimonial-card fade-in-on-scroll">
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"Completei meu entendimento do Mapa Astral de 2026 com essa ferramenta. É o
+                            companheiro perfeito para a leitura."</p>
+                        <p class="author">- Fernanda L.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 5: CTA -->
+            <section class="section cta-section">
+                <div class="cta-box glass-panel glow-border fade-in-up">
+                    <h2>Não perca essa oportunidade única!</h2>
+                    <p>Tenha um astrólogo pessoal a seu lado e transforme sua experiência astrológica.</p>
+
+                    <div class="price-tag">
+                        <span class="currency">R$</span>
+                        <span class="value">29,90</span>
+                    </div>
+
+                    <a href="https://pay.kirvano.com/063a242a-7e89-42da-8b48-4afbf3e15ff2"
+                        class="cta-button pulse-animation">Adicionar Astrólogo Virtual à Minha Compra!</a>
+
+                    <a href="#" onclick="showDownsell(event)" class="secondary-action">Não, obrigado. Quero prosseguir
+                        apenas com meu Mapa.</a>
+                    <p class="guarantee-text"><i class="fa-solid fa-lock"></i> Compra 100% Segura</p>
+                </div>
+            </section>
+
+            <!-- Conclusion -->
+            <footer class="footer">
+                <p>"Amplie sua jornada de autoconhecimento e permita que as estrelas guiem seu caminho. Estamos aqui
+                    para
+                    ajudar você a entender e aproveitar o máximo do seu mapa astral!"</p>
+                <div class="footer-decoration">✧ ☾ ✧</div>
+                <p class="copyright">&copy; 2025 Mapa Astral. Todos os direitos reservados.</p>
+            </footer>
+        </div><!-- End of original-offer -->
+
+        <!-- DOWNSELL SECTION (Hidden by default) -->
+        <div id="downsell-offer" style="display: none;">
+            <header class="hero" style="min-height: 80vh; justify-content: center; padding-top: 2rem;">
+                <div class="hero-content">
+                    <div class="intro-card fade-in-up"
+                        style="text-align: center; max-width: 700px; margin: 0 auto; border: 2px solid var(--gold-primary);">
+                        <h1 class="main-title" style="font-size: 2rem; margin-bottom: 1.5rem;">
+                            🎉 VOCÊ ACABA DE SER SELECIONADO PARA UM <br><span class="gold-text">DESCONTO
+                                RELÂMPAGO!</span>
+                        </h1>
+
+                        <div style="font-size: 1.15rem; margin-bottom: 2rem; color: var(--text-main);">
+                            <p style="margin-bottom: 1rem;">
+                                Liberamos um acesso especial ao astrólogo virtual Orion IA por <strong
+                                    class="gold-text">50% de desconto</strong>.
+                            </p>
+                            <p style="margin-bottom: 1rem;">
+                                Você foi um dos selecionados para destravar o pacote completo — incluindo consultas
+                                ilimitadas, respostas instantâneas, orientações personalizadas e todos os bônus
+                                originais — <strong>por apenas R$14,90</strong>.
+                            </p>
+                            <p>
+                                Esta oferta é exclusiva e aparece apenas uma vez.
+                            </p>
+                        </div>
+
+                        <div class="price-tag">
+                            <span class="currency">R$</span>
+                            <span class="value">14,90</span>
+                        </div>
+
+                        <a href="https://pay.kirvano.com/14d01f52-7f9d-4f8d-9457-f19ac11abcb9"
+                            class="cta-button pulse-animation"
+                            style="width: 100%; display: block; margin-left: auto; margin-right: auto; max-width: 100%; box-sizing: border-box;">ATIVAR
+                            MEU DESCONTO DE 50% AGORA</a>
+
+
+                    </div>
+                </div>
+            </header>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
